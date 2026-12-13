@@ -53,13 +53,12 @@ export default github;
 
 function respond(c: Context, format: Format, user: UserResponse, starCount: number, topLanguages: Array<string>): Response {
     if (format === "text") {
-        return textResponse(c, user, starCount, topLanguages);
+        return c.text(`Hi, I'm ${user.name}, a developer based in ${user.location}.
+You can reach me at ${user.email} or find me on GitHub at ${user.html_url}.
+I maintain ${user.public_repos} public repositories with a combined ${starCount} stars.
+My most used languages are ${topLanguages.join(", ")}.`);
     }
 
-    return jsonResponse(c, user, starCount, topLanguages);
-}
-
-function jsonResponse(c: Context, user: UserResponse, starCount: number, topLanguages: Array<string>): Response {
     return c.json({
         name: user.name,
         email: user.email,
@@ -72,11 +71,4 @@ function jsonResponse(c: Context, user: UserResponse, starCount: number, topLang
         publicRepos: user.public_repos,
         totalStarCount: starCount,
     });
-}
-
-function textResponse(c: Context, user: UserResponse, starCount: number, topLanguages: Array<string>): Response {
-    return c.text(`Hi, I'm ${user.name}, a developer based in ${user.location}.
-You can reach me at ${user.email} or find me on GitHub at ${user.html_url}.
-I maintain ${user.public_repos} public repositories with a combined ${starCount} stars.
-My most used languages are ${topLanguages.join(", ")}.`);
 }
