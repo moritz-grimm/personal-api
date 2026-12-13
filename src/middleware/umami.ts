@@ -1,6 +1,8 @@
-import type { MiddlewareHandler } from "hono";
 import { existsSync } from "node:fs";
 import { join } from "node:path";
+
+import type { MiddlewareHandler } from "hono";
+
 import { env } from "../lib/env.js";
 
 const envPath = join(process.cwd(), ".env");

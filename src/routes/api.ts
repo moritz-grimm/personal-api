@@ -1,4 +1,5 @@
 import { Hono } from "hono";
+
 import app from "../app.js";
 
 type Route = {

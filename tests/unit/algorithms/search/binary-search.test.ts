@@ -1,4 +1,5 @@
 import { describe, expect, test } from "vitest";
+
 import { binarySearch } from "../../../../src/lib/algorithms/search/binary-search.js";
 
 describe("binarySearch", () => {

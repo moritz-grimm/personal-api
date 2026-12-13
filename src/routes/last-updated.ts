@@ -1,7 +1,8 @@
 import type { Endpoints } from "@octokit/types";
 import { Hono } from "hono";
-import { namespacedCache } from "../lib/redis.js";
+
 import { env } from "../lib/env.js";
+import { namespacedCache } from "../lib/redis.js";
 
 type Commits = Endpoints["GET /repos/{owner}/{repo}/commits"]["response"]["data"];
 

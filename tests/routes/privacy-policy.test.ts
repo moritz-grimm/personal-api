@@ -1,4 +1,5 @@
 import { describe, expect, test } from "vitest";
+
 import app from "../../src/app.js";
 
 describe("GET /privacy-policy", () => {

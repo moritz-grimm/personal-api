@@ -1,6 +1,7 @@
 import { describe, expect, test } from "vitest";
-import { searchAlgorithmMap, sortingAlgorithmMap } from "../../src/lib/algorithms/algorithms.constants.js";
+
 import app from "../../src/app.js";
+import { searchAlgorithmMap, sortingAlgorithmMap } from "../../src/lib/algorithms/algorithms.constants.js";
 
 type Result = {
     time: number;

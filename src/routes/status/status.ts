@@ -1,7 +1,8 @@
 import { Hono } from "hono";
 import { HTTPException } from "hono/http-exception";
+
 import { namespacedCache } from "../../lib/redis.js";
-import { monitorSlugMap, TTL, type HeartbeatResponse, type StatusEntry, type StatusPageResponse } from "./status.constants.js";
+import { type HeartbeatResponse, monitorSlugMap, type StatusEntry, type StatusPageResponse, TTL } from "./status.constants.js";
 
 const status = new Hono();
 const cache = namespacedCache("status");

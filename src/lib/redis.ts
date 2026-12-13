@@ -1,4 +1,5 @@
 import { createClient } from "redis";
+
 import { env } from "./env.js";
 
 type NamespacedCache = {

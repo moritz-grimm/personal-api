@@ -1,4 +1,5 @@
 import type { Context } from "hono";
+
 import { MAX_ARRAY_SIZE } from "./algorithms.constants.js";
 
 export function isNumberArray(arr: Array<unknown>): boolean {

@@ -1,5 +1,6 @@
 import { Hono } from "hono";
-import { ALLOWED_ADDITIONS, AVAILABLE_POTS, POT_INFO, potStates, type AllowedAdditions, type AvailablePots, type PotInfo } from "./418.constants.js";
+
+import { ALLOWED_ADDITIONS, type AllowedAdditions, AVAILABLE_POTS, type AvailablePots, POT_INFO, type PotInfo, potStates } from "./418.constants.js";
 
 const fourhundredeighteen = new Hono();
 

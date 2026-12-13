@@ -1,4 +1,5 @@
 import { describe, expect, test } from "vitest";
+
 import { elonSort } from "../../../../src/lib/algorithms/sorting/elon-sort.js";
 
 describe.skipIf(process.env.RUN_SLOW !== "1")("elon-sort", () => {

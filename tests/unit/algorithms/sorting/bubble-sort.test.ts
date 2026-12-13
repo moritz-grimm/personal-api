@@ -1,4 +1,5 @@
 import { describe, expect, test } from "vitest";
+
 import { bubbleSort } from "../../../../src/lib/algorithms/sorting/bubble-sort.js";
 
 describe("bubble-sort", () => {

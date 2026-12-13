@@ -22,7 +22,7 @@
         "redis": "^5.12.1"
     },
     "devDependencies": {
-        "@moritz-grimm/eslint-config": "^2.2.0",
+        "@moritz-grimm/eslint-config": "^3.0.0",
         "@octokit/types": "^16.0.0",
         "@types/node": "^20.19.39",
         "@vitest/coverage-v8": "^4.1.4",

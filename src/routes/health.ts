@@ -1,4 +1,5 @@
 import { Hono } from "hono";
+
 import pkg from "../../package.json" with { type: "json" };
 import { redis } from "../lib/redis.js";
 
